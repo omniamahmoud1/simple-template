@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML, CSS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        html{
+    scroll-behavior: smooth;
+    }
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+:root {
+            /* الألوان الأساسية */
+            --blue-500: hsl(215, 51%, 70%);
+            --cyan-400: hsl(178, 100%, 50%);
+            
+            /* ألوان الخلفية */
+            --blue-950: hsl(217, 54%, 11%); 
+            --blue-900: hsl(216, 50%, 16%); 
+            --blue-800: hsl(215, 32%, 27%);
+            
+            /* اللون الأبيض */
+            --white: hsl(0, 0%, 100%);
+            --font-family: 'Outfit', sans-serif;
+        }
+body{
+    font-family: var(--font-family);
+    font-weight: 300;
+    margin: 0;
+    font-size: 18px;
+    background-color: var(--blue-950);
+}
+.container{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:20px  auto;
+}
+
+.container-box{
+    padding: 30px;
+    border-radius: 15px;
+    background-color: var(--blue-800);
+}
+@media(max-width:477px){
+    .container{
+        width: 350px;
+    }
+    .container-box{
+    padding: 15px;
+    border-radius: 8px;
+    background-color: var(--blue-800);
+}
+}
+p{
+    color: var(--blue-500);
+}
+
+.image{
+    width: 100%;
+    height: 35%;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.image img{
+    width: 100%;
+}
+.image:hover:before{
+    display: block;
+}
+.image:before{
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+background-image: url(images/icon-view.svg);
+background-repeat: no-repeat;
+background-position: center center;
+background-size: 60px 60px;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 255, 235, 0.5);
+opacity: 1;
+z-index: 1000;
+display: none;
+}
+.text .line{
+    display: inline-block;
+    width: 100%;
+    height: .3px;
+    background-color: var(--blue-500);
+    margin:30px 0;
+}
+.text .par1{
+    color: var(--white);
+    font-weight: 600;
+    transition: .3s ease;
+    cursor: pointer;
+}
+.text .par1:hover,
+.footer span:hover{
+    color: var(--cyan-400);
+}
+.text .spans{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+.text .spans .span1{
+    color: var(--cyan-400);
+    font-weight: 400;
+}
+.text .spans .span1 span{
+    margin-left: 8px;
+}
+.text .spans .span2{
+    color: var(--blue-500);
+    font-weight: 400;
+}
+
+.text .spans .span2 span{
+    margin-left: 8px;
+}
+.footer img{
+    width: 50px;
+    border: 1px solid var(--white);
+    border-radius: 50%;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.footer span{
+color: var(--white);
+cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="container-box">
+            <div class="image">
+            <img src="images/image-equilibrium.jpg" alt="">
+        </div>
+        <div class="text">
+            <p class="par1">Equilibrium #3429</p>
+            <p class="par2">Our Equilibrium collection promotes balance and calm.</p>
+            <div class="spans">
+                <div class="span1"><img src="images/icon-ethereum.svg" alt=""><span>0.041 ETH</span></div>
+                <div class="span2"><img src="images/icon-clock.svg" alt=""><span>3 days left</span></div>
+            </div>
+            <span class="line"></span>
+        </div>
+        <div class="footer">
+            <img src="images/image-avatar.png" alt="">
+            <p>Creation of <span>Jules Wyvern</span></p>
+        </div>
+        </div>
+        
+    </div>
+</body>
+</html>
